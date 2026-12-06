@@ -3,39 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>くらしの手 名刺（91×55mm）</title>
+<title>くらしの手 名刺（91×55mm）見やすさ優先版</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
 <style>
-  /* ピンク指定パレット（ロゴ案から抽出） */
-  :root{ --pink:#DB8C88; --pink-d:#C4716D; --pink-l:#F7E6E3; --cream:#FFFBF8; --brown:#7A5A45; --sub:#9A8576; }
+  /* 高齢の方にも読みやすく：ゴシック体・太め・大きめ・濃い文字色 */
+  :root{ --pink:#DB8C88; --pink-d:#B8605C; --pink-l:#F7E6E3; --cream:#FFFBF8; --ink:#3A2C24; --brown:#5E4535; }
   *{ box-sizing:border-box; margin:0; padding:0; }
-  body{ background:#EDE7E3; font-family:"Zen Kaku Gothic New",sans-serif; color:var(--brown); padding:10mm; display:flex; flex-wrap:wrap; gap:10mm; justify-content:center; }
+  body{ background:#EDE7E3; font-family:"Zen Kaku Gothic New",sans-serif; color:var(--ink); padding:10mm; display:flex; flex-wrap:wrap; gap:10mm; justify-content:center; }
   .card{ width:91mm; height:55mm; position:relative; overflow:hidden; box-shadow:0 2mm 6mm rgba(0,0,0,.12); }
   .label{ width:100%; text-align:center; font-size:11px; color:#888; margin-bottom:-6mm; }
 
   /* 表 */
-  .front{ background:#FFFFFF; display:grid; grid-template-columns:30mm 1fr; align-items:center; padding:5mm 6mm 5mm 4mm; gap:3mm; }
+  .front{ background:#FFFFFF; display:grid; grid-template-columns:25mm 1fr; align-items:center; padding:4mm 5mm 5mm 4mm; gap:3mm; }
   .front::after{ content:""; position:absolute; left:0; right:0; bottom:0; height:1.6mm; background:var(--pink); }
-  .f-logo img{ width:30mm; height:30mm; object-fit:contain; display:block; }
-  .f-main .role{ font-size:2mm; color:var(--sub); letter-spacing:.08em; line-height:1.6; }
-  .f-main .nm{ font-family:"Shippori Mincho",serif; font-weight:600; font-size:5mm; letter-spacing:.22em; margin-top:.8mm; color:var(--brown); }
-  .f-main .ro{ font-size:2mm; letter-spacing:.2em; color:var(--pink-d); margin-top:.2mm; }
-  .f-main .info{ margin-top:3mm; padding-top:2.2mm; border-top:.2mm solid var(--pink-l); font-size:2mm; line-height:1.8; letter-spacing:.03em; }
-  .f-main .info b{ display:inline-block; width:8mm; color:var(--pink-d); font-weight:500; }
+  .f-logo img{ width:25mm; height:25mm; object-fit:contain; display:block; }
+  .f-main .role{ font-size:2.4mm; font-weight:500; color:var(--brown); line-height:1.5; }
+  .f-main .nm{ font-weight:700; font-size:6mm; letter-spacing:.12em; margin-top:.6mm; color:var(--ink); line-height:1.25; }
+  .f-main .ro{ font-size:2.2mm; font-weight:500; letter-spacing:.12em; color:var(--brown); }
+  .f-main .tel{ margin-top:2.6mm; padding-top:2mm; border-top:.3mm solid var(--pink); }
+  .f-main .tel small{ display:block; font-size:2.4mm; font-weight:700; color:var(--pink-d); }
+  .f-main .tel b{ display:block; font-size:4.6mm; font-weight:700; letter-spacing:.04em; color:var(--ink); line-height:1.25; }
+  .f-main .line{ font-size:2.4mm; font-weight:500; color:var(--brown); margin-top:.8mm; }
 
   /* 裏 */
-  .back{ background:var(--pink); color:#fff; display:grid; grid-template-columns:1fr 20mm; gap:4mm; padding:6.5mm; align-items:center; }
-  .b-copy .shop{ font-family:"Shippori Mincho",serif; font-weight:600; font-size:3.4mm; letter-spacing:.2em; }
-  .b-copy .shop small{ font-family:"Zen Kaku Gothic New",sans-serif; font-weight:400; font-size:2mm; letter-spacing:.1em; margin-left:1.5mm; }
-  .b-copy h2{ font-family:"Shippori Mincho",serif; font-weight:500; font-size:3.9mm; letter-spacing:.12em; line-height:1.7; margin:2.4mm 0 2.4mm; }
-  .b-copy ul{ list-style:none; font-size:2.1mm; line-height:1.9; }
-  .b-copy li::before{ content:"・"; }
-  .b-copy .area{ font-size:1.9mm; margin-top:1.6mm; opacity:.92; letter-spacing:.04em; }
+  .back{ background:var(--cream); color:var(--ink); display:grid; grid-template-columns:1fr 21mm; gap:4mm; padding:5mm 5.5mm; align-items:center; border-top:3mm solid var(--pink); }
+  .b-copy .shop{ font-weight:700; font-size:4.4mm; letter-spacing:.1em; color:var(--ink); }
+  .b-copy .shop small{ display:block; font-weight:700; font-size:2.6mm; letter-spacing:.04em; color:var(--pink-d); margin-top:.3mm; }
+  .b-copy ul{ list-style:none; margin-top:2mm; }
+  .b-copy li{ font-size:2.9mm; font-weight:700; line-height:1.65; color:var(--ink); padding-left:3mm; position:relative; }
+  .b-copy li::before{ content:""; position:absolute; left:0; top:1.6mm; width:1.6mm; height:1.6mm; border-radius:50%; background:var(--pink); }
+  .b-copy .area{ font-size:2.5mm; font-weight:500; margin-top:1.6mm; color:var(--brown); line-height:1.5; }
   .b-qr{ text-align:center; }
-  .b-qr .qr{ width:20mm; height:20mm; background:#fff; border-radius:1.5mm; display:grid; place-items:center; color:var(--pink-d); font-size:2mm; line-height:1.4; }
-  .b-qr p{ font-size:1.9mm; margin-top:1.4mm; line-height:1.5; letter-spacing:.04em; }
+  .b-qr .qr{ width:21mm; height:21mm; background:#fff; border:.5mm solid var(--pink); border-radius:1.5mm; display:grid; place-items:center; color:var(--pink-d); font-size:2.2mm; line-height:1.4; }
+  .b-qr p{ font-size:2.4mm; font-weight:700; margin-top:1.2mm; line-height:1.4; color:var(--ink); }
 
   @media print{
     @page{ size:91mm 55mm; margin:0; }
@@ -47,31 +49,28 @@
 </head>
 <body>
 
-<div class="label">表面（ロゴはD案の仮置き）</div>
+<div class="label">表面</div>
 <div class="card front" id="front">
   <div class="f-logo"><img src="assets/logo_kurashinote_round_transparent.png" alt="くらしの手"></div>
   <div class="f-main">
-    <div class="role">代表<br>整理収納アドバイザー1級／終活アドバイザー</div>
+    <div class="role">代表　整理収納アドバイザー1級<br>終活アドバイザー</div>
     <div class="nm">藤田 美枝子</div>
     <div class="ro">MIEKO FUJITA</div>
-    <div class="info">
-      <b>TEL</b>090-8964-0944<br>
-      <b>LINE</b>裏面のQRコードから
-    </div>
+    <div class="tel"><small>お電話</small><b>090-8964-0944</b></div>
+    <div class="line">LINEは裏面のQRコードから</div>
   </div>
 </div>
 
 <div class="label">裏面</div>
 <div class="card back" id="back">
   <div class="b-copy">
-    <div class="shop">くらしの手<small>家事代行と片づけ</small></div>
-    <h2>暮らしに、<br>そっと手を添える。</h2>
+    <div class="shop">くらしの手<small>富士・富士宮の家事代行と片づけ</small></div>
     <ul>
       <li>お掃除・水まわり</li>
       <li>整理収納・片づけ</li>
       <li>生前整理・実家の片づけ</li>
     </ul>
-    <div class="area">対応：富士・富士宮・三島・沼津・御殿場</div>
+    <div class="area">対応：富士市・富士宮市・三島市<br>沼津市・御殿場市</div>
   </div>
   <div class="b-qr">
     <div class="qr">LINE<br>QRコード</div>
