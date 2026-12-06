@@ -213,6 +213,48 @@
     .hero .btns .btn{ width:100%; }
     footer .info{ font-size:12px; }
   }
+
+  /* ===== 手作り感を出すための上書き（AIっぽさを減らす） ===== */
+  .sec-title .en{ display:none; }
+  .sec-title{ text-align:left; margin-bottom:28px; }
+  .sec-title h2{ display:inline; color:var(--ink); font-size:clamp(22px,3.6vw,28px); letter-spacing:.06em; background:linear-gradient(transparent 68%, var(--pink-l) 68%); padding:0 2px; }
+  .sec-title h2::before, .sec-title h2::after{ display:none; }
+  .sec-title p{ margin-top:14px; }
+  .bg-pink::before, .bg-pink::after{ display:none; }
+  .bg-pink{ background:#FBF4F1; }
+  .worries{ display:block; max-width:none; margin:0; background:#fff; border-radius:6px; padding:8px 24px; }
+  .worries li{ border:none; border-bottom:1px dashed var(--line); border-radius:0; padding:14px 0 14px 34px; background:none; }
+  .worries li:last-child{ border-bottom:none; }
+  .worries li::before{ left:4px; top:22px; } .worries li::after{ left:8px; top:23px; }
+  .answer{ text-align:left; font-size:18px; margin-top:24px; }
+  .about{ border:none; border-radius:6px; }
+  .svc, .ba-item, .area-box, .blog a, details, .price-table, .step{ border:none; border-radius:6px; box-shadow:0 1px 0 var(--line); }
+  .services{ gap:28px; }
+  .svc .icon-panel{ display:none; }
+  .svc{ background:none; box-shadow:none; border-top:3px solid var(--pink); border-radius:0; }
+  .svc .body{ padding:18px 2px 0; }
+  .features{ gap:0; max-width:none; }
+  .feature{ display:block; background:none; border:none; border-radius:0; border-bottom:1px solid var(--line); padding:22px 0; }
+  .feature .no{ display:none; }
+  .feature h3{ font-size:19px; }
+  .voices{ display:block; max-width:none; }
+  .voice{ background:none; border:none; border-left:3px solid var(--pink); border-radius:0; padding:4px 0 4px 18px; margin-bottom:22px; }
+  .voice::before{ display:none; }
+  .voice .who{ text-align:left; }
+  .quote{ text-align:left; margin-bottom:28px; }
+  .flow{ gap:0; }
+  .step{ background:none; box-shadow:none; border-radius:0; text-align:left; padding:16px 18px 16px 0; border-top:2px solid var(--pink); }
+  .step::before{ font-family:"Zen Kaku Gothic New",sans-serif; font-size:14px; color:var(--pink-d); content:"STEP " counter(step); margin:0 0 4px; font-weight:700; letter-spacing:.06em; }
+  .area-box{ text-align:left; }
+  .creds{ margin-top:18px; font-size:13px; color:var(--brown); line-height:1.9; }
+  .cta{ text-align:left; }
+  .cta .btns{ justify-content:flex-start; }
+  @media (max-width:820px){ .step{ border-top-width:1px; } }
+  .about, .faq, .price-table, .area-box, .note, .quote, .ba, .worries{ max-width:none; margin-left:0; margin-right:0; }
+  .quote{ padding-left:0; }
+  .mid-cta{ text-align:left; }
+  .blog-more{ text-align:left; }
+
 </style>
 </head>
 <body>
@@ -238,7 +280,7 @@
       <p class="kicker"><span class="nb">富士・富士宮・三島・沼津・静岡の</span><span class="nb">家事代行と片づけ</span></p>
       <h1>暮らしに、<br><span class="nb">そっと手を添える。</span></h1>
       <p class="lead">お掃除や水まわりから、片づけ・整理収納、<br>生前整理や実家の片づけまで。<br>暮らしのことを、ていねいにお手伝いします。</p>
-      <div class="badges"><span>整理収納アドバイザー1級</span><span>終活アドバイザー</span><span>遺品整理士</span><span>活動8年・のべ1,000回</span><span>損害賠償保険に加入</span></div>
+      <p class="creds">整理収納アドバイザー1級／終活アドバイザー／遺品整理士<br>活動8年・のべ1,000回以上／損害賠償保険に加入</p>
       <div class="btns">
         <a href="https://lin.ee/IP7Fukz" class="btn btn-line">LINEで予約・相談する</a>
         <a href="#price" class="btn btn-ghost">料金を見る</a>
